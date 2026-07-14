@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mensagens Parceiras - Semana ???</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1" charset = "UTF-8"> 
+        <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+    <body>
+        <div class="topnav">
+            <h1>Mensagens Parceiras - Semana ???</h1>
+        </div>
+        <div class="message-form" id = "message-form">
+  		    <div class="message-insert">
+    			 <label for="message" id = "message-title">Insira a mensagem:</label>
+                 <textarea id="message" name="cript" class="message-cript" rows="4" cols="50" placeholder="Sua mensagem criptografada..." required></textarea>
+  		    </div>
+  		    <div class="message-insert" id = "message-button">
+    		    <button type="button" id="btn-crypt">Criptografar Mensagem</button>
+                <button type="button" id="btn-decrypt">Descriptografar Mensagem</button>
+  		    </div>
+        </div>
+        <div class="result">
+            <p class="result-before">Resultado:</p>
+            <p class="text-result" id = "text-result"></p>
+            <img id="qr-code" src="" alt="QR Code do resultado">
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
