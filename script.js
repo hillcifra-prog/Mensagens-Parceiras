@@ -41,7 +41,7 @@ botaoDescriptografar.addEventListener("click", function(){
     caixaResultado.innerText = mensagemFinal;
 
     let linkQRCode = "https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=";
-    linkQRCode += mensagemFinal;
+    linkQRCode += encodeURIComponent(mensagemFinal);
 
     imagemQrCode.src = linkQRCode;
 });
@@ -82,7 +82,7 @@ botaoCriptografar.addEventListener("click", function(){
     caixaResultado.innerText = mensagemFinal;
 
     let linkQRCode = "https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=";
-    linkQRCode += mensagemFinal;
+    linkQRCode += encodeURIComponent(mensagemFinal);
 
     imagemQrCode.src = linkQRCode;
 });
