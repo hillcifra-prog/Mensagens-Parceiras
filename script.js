@@ -3,7 +3,7 @@ const botaoCriptografar = document.getElementById("btn-crypt");
 const botaoDescriptografar = document.getElementById("btn-decrypt");
 const caixaResultado = document.getElementById("text-result");
 const imagemQrCode = document.getElementById("qr-code");
-const tabelaCaracteres = " 1234567890ABCDEFGHIJKLMNOPQRSTUVWXYZÁÀÃÂÉÈÊÍÌÓÒÕÔÚÙÇabcdefghijklmnopqrstuvwxyzáàãâéèêóòõôúùç,.!?:;'@#$%&=+<>()[]{}°ª";
+const tabelaCaracteres = " 1234567890ABCDEFGHIJKLMNOPQRSTUVWXYZÁÀÃÂÉÈÊÍÌÓÒÕÔÚÙÇabcdefghijklmnopqrstuvwxyzáàãâéèêíìóòõôúùç,.!?:;'@#$%&=+<>()[]{}°ª";
 const numeroCaracteres = tabelaCaracteres.length;
 
 function mod(n, m) {
@@ -58,11 +58,11 @@ botaoDescriptografar.addEventListener("click", function(){
         let num2 = Math.max(0, tabelaCaracteres.indexOf(bloco[1]));
         let num3 = Math.max(0, tabelaCaracteres.indexOf(bloco[2]));
         let num4 = Math.max(0, tabelaCaracteres.indexOf(bloco[3]));
-
-        let numdescrypt1 = (23 * num1) + (115 * num2) + (12 * num3) + (92 * num4);
-        let numdescrypt2 = (24 * num1) + (1 * num2) + (70 * num3) + (16 * num4);
-        let numdescrypt3 = (2 * num1) + (0 * num2) + (1 * num3) + (114 * num4);
-        let numdescrypt4 = (51 * num1) + (115 * num2) + (85 * num3) + (113 * num4);
+        
+        let numdescrypt1 = (-211 * num1) + (-2 * num2) + (-105 * num3) + (326 * num4);
+        let numdescrypt2 = (141 * num1) + num2 + (70 * num3) + (-218 * num4);
+        let numdescrypt3 = (2 * num1) + num3 + (-3 * num4);
+        let numdescrypt4 = (-300 * num1) + (-2 * num2) + (-149 * num3) + (464 * num4);
 
         mensagemFinal += tabelaCaracteres[mod(numdescrypt1, numeroCaracteres)];
         mensagemFinal += tabelaCaracteres[mod(numdescrypt2, numeroCaracteres)];
