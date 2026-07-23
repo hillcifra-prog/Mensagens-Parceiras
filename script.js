@@ -3,8 +3,8 @@ const botaoCriptografar = document.getElementById("btn-crypt");
 const botaoDescriptografar = document.getElementById("btn-decrypt");
 const caixaResultado = document.getElementById("text-result");
 const imagemQrCode = document.getElementById("qr-code");
-const tabelaCaracteres = " ABCDEFGHIJKLMNOPQRSTUVWXYZÁÀÃÂÉÈÊÍÌÓÒÕÔÚÙÇ,.!?:;'@#$%&=+<>()[]{}°ª";
-
+const tabelaCaracteres = " 1234567890ABCDEFGHIJKLMNOPQRSTUVWXYZÁÀÃÂÉÈÊÍÌÓÒÕÔÚÙÇabcdefghijklmnopqrstuvwxyzáàãâéèêóòõôúùç,.!?:;'@#$%&=+<>()[]{}°ª";
+const numeroCaracteres = 117;
 botaoDescriptografar.addEventListener("click", function(){
 
     let texto = caixaMensagem.value.toUpperCase();
@@ -27,10 +27,10 @@ botaoDescriptografar.addEventListener("click", function(){
         let numdescrypt3 = (2 * num1) + num3 + (-3 * num4);
         let numdescrypt4 = (-300 * num1) + (-2 * num2) + (-149 * num3) + (464 * num4);
 
-        let numFinal1 = ((numdescrypt1 % 67) + 67) % 67;
-        let numFinal2 = ((numdescrypt2 % 67) + 67) % 67;
-        let numFinal3 = ((numdescrypt3 % 67) + 67) % 67;
-        let numFinal4 = ((numdescrypt4 % 67) + 67) % 67;
+        let numFinal1 = ((numdescrypt1 % numeroCaracteres) + numeroCaracteres) % numeroCaracteres;
+        let numFinal2 = ((numdescrypt2 % numeroCaracteres) + numeroCaracteres) % numeroCaracteres;
+        let numFinal3 = ((numdescrypt3 % numeroCaracteres) + numeroCaracteres) % numeroCaracteres;
+        let numFinal4 = ((numdescrypt4 % numeroCaracteres) + numeroCaracteres) % numeroCaracteres;
 
         mensagemFinal += tabelaCaracteres[numFinal1];
         mensagemFinal += tabelaCaracteres[numFinal2];
@@ -68,10 +68,10 @@ botaoCriptografar.addEventListener("click", function(){
         let numcrypt3 = (-2 * num1) + (-18 * num2) + (8 * num3) + (-7 * num4);
         let numcrypt4 = (2 * num2) + (9 * num3) + num4;
 
-        let numFinal1 = ((numcrypt1 % 67) + 67) % 67;
-        let numFinal2 = ((numcrypt2 % 67) + 67) % 67;
-        let numFinal3 = ((numcrypt3 % 67) + 67) % 67;
-        let numFinal4 = ((numcrypt4 % 67) + 67) % 67;
+        let numFinal1 = ((numcrypt1 % numeroCaracteres) + numeroCaracteres) % numeroCaracteres;
+        let numFinal2 = ((numcrypt2 % numeroCaracteres) + numeroCaracteres) % numeroCaracteres;
+        let numFinal3 = ((numcrypt3 % numeroCaracteres) + numeroCaracteres) % numeroCaracteres;
+        let numFinal4 = ((numcrypt4 % numeroCaracteres) + numeroCaracteres) % numeroCaracteres;
 
         mensagemFinal += tabelaCaracteres[numFinal1];
         mensagemFinal += tabelaCaracteres[numFinal2];
