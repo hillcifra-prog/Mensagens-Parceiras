@@ -1,27 +1,35 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
     <head>
-        <title>Dia de Combate a Violência Contra a Mulher</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1" charset = "UTF-8"> 
+        <title>Dia de Combate à Violência Contra a Mulher</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Rokkitt:wght@700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
         <link rel="stylesheet" type="text/css" href="style.css">
     </head>
     <body>
         <div class="topnav">
-            <h1>Dia de Combate a Violência Contra a Mulher - Descriptografia de Mensagens</h1>
+            <h1>Dia de Combate à Violência Contra a Mulher<br><small>Descriptografia de Mensagens</small></h1>
         </div>
-        <div class="message-form" id = "message-form">
-  		    <div class="message-insert">
-    			 <label for="message" id = "message-title">Insira a mensagem:</label>
-                 <textarea id="message" name="cript" class="message-cript" rows="4" cols="50" placeholder="Sua mensagem criptografada..." required></textarea>
-  		    </div>
-  		    <div class="message-insert" id = "message-button">
+
+        <div class="message-form" id="message-form">
+            <div class="message-insert">
+                 <label for="message" id="message-title">Insira a mensagem:</label>
+                 <textarea id="message" name="cript" class="message-cript" rows="5" placeholder="Sua mensagem criptografada..." required></textarea>
+            </div>
+            <div class="message-insert" id="message-button">
                 <button type="button" id="btn-decrypt">Descriptografar Mensagem</button>
-  		    </div>
+            </div>
         </div>
+
         <div class="result">
             <p class="result-before">Resultado:</p>
-            <p class="text-result" id = "text-result"></p>
+            <p class="text-result" id="text-result"></p>
         </div>
+
         <script src="script.js"></script>
     </body>
 </html>
